@@ -1,0 +1,7 @@
+{
+  "uuid": "tapeback-gnome-extension@henriquecouto.github.com",
+  "name": "Tapeback Integration",
+  "description": "Control Tapeback recording from GNOME Shell.",
+  "shell-version": ["50", "51"],
+  "url": "https://github.com/henriquecouto/tapeback-gnome-extension"
+}

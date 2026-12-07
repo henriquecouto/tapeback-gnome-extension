@@ -1,0 +1,17 @@
+.tapeback-recording {
+    color: #e01b24;
+}
+
+.tapeback-status-dialog {
+    min-width: 460px;
+}
+
+.tapeback-status-scroll {
+    min-width: 460px;
+    max-height: 400px;
+}
+
+.tapeback-status-label {
+    font-family: "Source Code Pro", "DejaVu Sans Mono", monospace;
+    font-size: 0.9em;
+}
